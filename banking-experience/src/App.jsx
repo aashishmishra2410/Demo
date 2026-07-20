@@ -5,6 +5,7 @@ import {
   formatMoney,
   transactions,
 } from './data'
+import heroImage from './assets/banking-hero.png'
 import './App.css'
 
 function BrandMark() {
@@ -67,7 +68,11 @@ export default function App() {
         </div>
       </header>
 
-      <section className="hero" aria-label="Meridian banking experience">
+      <section
+        className="hero"
+        aria-label="Meridian banking experience"
+        style={{ '--hero-image': `url(${heroImage})` }}
+      >
         <div className="hero-copy">
           <p className="hero-brand">Meridian</p>
           <h1 className="hero-title">
